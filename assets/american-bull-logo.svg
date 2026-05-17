@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 310" role="img" aria-labelledby="title desc">
+  <title id="title">American Bull Co. Junk Removal and Hauling logo</title>
+  <desc id="desc">American Bull Co. logo recreated from the provided screenshot with red, white, and blue horns on a black badge.</desc>
+  <defs>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000" flood-opacity=".45"/>
+    </filter>
+  </defs>
+  <rect width="900" height="310" fill="#000"/>
+  <g filter="url(#softShadow)">
+    <path d="M187 98C115 65 81 37 70 19c-10 60 4 105 43 137 36 31 87 39 154 35l-9-42c-29 4-55 0-78-12-22-12-37-26-44-45 18 12 49 25 93 38z" fill="#f7f7f2"/>
+    <path d="M151 105c-31-15-52-31-63-48 1 40 15 70 44 90 25 17 58 24 98 22l-7-27c-31-3-55-13-72-37z" fill="#193f8a"/>
+    <path d="M169 121c18 12 39 18 64 20l5 22c-39 2-72-5-97-21 9-8 19-15 28-21z" fill="#d82429"/>
+    <g fill="#fff">
+      <path d="M123 94l7 12 13-3-9 10 7 12-13-5-9 10 1-13-13-5 13-3z"/>
+      <path d="M157 113l6 10 11-3-7 9 6 10-11-4-7 9v-11l-11-4 11-3z"/>
+      <path d="M193 127l5 9 10-2-7 8 5 9-10-4-7 8 1-10-10-4 10-2z"/>
+    </g>
+    <path d="M713 98c72-33 106-61 117-79 10 60-4 105-43 137-36 31-87 39-154 35l9-42c29 4 55 0 78-12 22-12 37-26 44-45-18 12-49 25-93 38z" fill="#f7f7f2"/>
+    <path d="M749 105c31-15 52-31 63-48-1 40-15 70-44 90-25 17-58 24-98 22l7-27c31-3 55-13 72-37z" fill="#d82429"/>
+    <path d="M731 121c-18 12-39 18-64 20l-5 22c39 2 72-5 97-21-9-8-19-15-28-21z" fill="#f7f7f2"/>
+    <path d="M250 111h400l46 31-46 31H250l-46-31z" fill="#111" stroke="#f7f7f2" stroke-width="10"/>
+    <path d="M114 130h672l29 31-29 31H114l-29-31z" fill="#111" stroke="#d82429" stroke-width="8"/>
+    <text x="450" y="174" text-anchor="middle" font-family="Arial Black, Impact, sans-serif" font-size="58" fill="#f7f7f2" letter-spacing="2">AMERICAN BULL CO.</text>
+    <path d="M207 211h486l35 24-35 24H207l-35-24z" fill="#111" stroke="#d82429" stroke-width="7"/>
+    <text x="450" y="242" text-anchor="middle" font-family="Arial Black, Impact, sans-serif" font-size="28" fill="#f7f7f2" letter-spacing="3">JUNK REMOVAL &amp; HAULING</text>
+    <text x="450" y="278" text-anchor="middle" font-family="Arial Black, Impact, sans-serif" font-size="21" fill="#f7f7f2" letter-spacing="4">FRESNO, CA</text>
+  </g>
+</svg>
